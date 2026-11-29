@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/manish-profile-visual.png" alt="Manish Bhargava — Software Engineer portfolio" width="100%" />
+<img src="assets/download.png" alt="Manish Bhargava — Software Engineer portfolio" width="100%" />
 
 # Manish Bhargava
 
